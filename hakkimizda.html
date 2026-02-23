@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kurumsal | İBA Group</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200;400;600&family=Inter:wght@200;300;400;600&display=swap');
+
+    :root {
+      --primary: #0d1117; 
+      --secondary: #b8924a; 
+      --accent: #161b22;
+    }
+
+    body { font-family: 'Inter', sans-serif; color: #d1d5db; background-color: var(--primary); margin: 0; }
+    h1, h2, h3, h4 { font-family: 'Oswald', sans-serif; text-transform: uppercase; letter-spacing: 0.15em; }
+
+    .header-active {
+      background: rgba(13, 17, 23, 0.98) !important;
+      padding: 0.7rem 0 !important;
+      border-bottom: 1px solid rgba(184, 146, 74, 0.2);
+    }
+
+    .reveal { opacity: 0; transform: translateY(30px); transition: all 1s ease-out; }
+    .reveal.active { opacity: 1; transform: translateY(0); }
+
+    .gold-border { border-left: 3px solid var(--secondary); padding-left: 2rem; }
+    .bg-dark-accent { background-color: var(--accent); }
+  </style>
+</head>
+<body>
+
+  <header id="siteHeader" class="fixed inset-x-0 top-0 z-50 transition-all duration-500 py-8 bg-[var(--primary)]">
+    <div class="container mx-auto px-6 lg:px-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-5">
+        <img src="iba-group-logo.png" alt="Logo" class="h-16 lg:h-20 brightness-0 invert" />
+        <div class="flex flex-col border-l border-white/10 pl-5">
+          <span class="text-white text-xl lg:text-2xl font-light tracking-widest uppercase leading-none">İBA GROUP</span>
+          <span class="text-[var(--secondary)] text-[8px] tracking-[0.5em] font-medium uppercase mt-1">Yapı & İnşaat</span>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-10 text-white uppercase text-[10px] tracking-widest font-bold">
+        <a href="index.html" class="hover:text-[var(--secondary)] transition-all">Anasayfa</a>
+        <a href="hakkimizda.html" class="text-[var(--secondary)]">Kurumsal</a>
+        <a href="projeler.html" class="hover:text-[var(--secondary)] transition-all">Projeler</a>
+        <a href="iletisim.html" class="border border-[var(--secondary)] px-6 py-2.5 hover:bg-[var(--secondary)] hover:text-white transition-all">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="pt-48">
+    <section class="container mx-auto px-6 lg:px-16 mb-24 reveal active">
+      <span class="text-[var(--secondary)] font-bold tracking-[0.6em] text-[10px] mb-4 block uppercase">Kurumsal Profil</span>
+      <h1 class="text-5xl md:text-8xl text-white font-bold leading-none">BİZ <br/> <span class="font-light text-[var(--secondary)]">KİMİZ?</span></h1>
+    </section>
+
+    <section class="container mx-auto px-6 lg:px-16 mb-32">
+      <div class="grid lg:grid-cols-2 gap-20">
+        <div class="reveal">
+          <p class="text-gray-300 text-xl leading-relaxed font-light mb-8">
+            İnşaat ve yatırım alanlarında faaliyet gösteren İBA Group, çevreye duyarlı, modern ve estetik yapılar üretmeyi temel misyonu olarak benimsemektedir.
+          </p>
+          <p class="text-gray-400 text-lg leading-relaxed font-light mb-8">
+            Geliştirdiğimiz projelerde yalnızca fonksiyonel gereksinimleri değil, aynı zamanda insan ruhuna dokunan, nitelikli yaşam alanları oluşturmayı hedefliyoruz. En küçük detayları dahi titizlikle ele alarak, yüksek katma değerli, çağdaş ve uzun ömürlü projeler üretmeyi ilke ediniyoruz.
+          </p>
+          <p class="text-gray-400 text-lg leading-relaxed font-light">
+            Kentsel dönüşüm sürecini yalnızca bir inşaat faaliyeti olarak değil; sosyal, teknik ve hukuki boyutlarıyla ele alınması gereken bütüncül bir yönetim süreci olarak değerlendiriyoruz.
+          </p>
+        </div>
+        <div class="reveal gold-border flex flex-col justify-center" style="transition-delay: 200ms;">
+          <h2 class="text-3xl text-white font-bold mb-6">VİZYONUMUZ</h2>
+          <p class="text-gray-400 text-lg leading-relaxed font-light italic">
+            "Türkiye'de ve uluslararası arenada güvenilirliği, yenilikçi bakış açısı ve yüksek katma değerli projeleriyle öne çıkan, inşaat sektöründe referans alınan bir marka olmaktır."
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-dark-accent py-24">
+      <div class="container mx-auto px-6 lg:px-16 grid md:grid-cols-3 gap-16">
+        <div class="reveal text-center">
+          <i class="fa-solid fa-shield-halved text-4xl text-[var(--secondary)] mb-6"></i>
+          <h3 class="text-xl text-white font-bold mb-4">GÜVEN</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Tüm projelerimizde deprem güvenliğini ve hukuki şeffaflığı ön planda tutuyoruz.</p>
+        </div>
+        <div class="reveal text-center" style="transition-delay: 150ms;">
+          <i class="fa-solid fa-compass-drafting text-4xl text-[var(--secondary)] mb-6"></i>
+          <h3 class="text-xl text-white font-bold mb-4">ESTETİK</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Modern mimari çizgileri, fonksiyonel tasarım anlayışıyla harmanlıyoruz.</p>
+        </div>
+        <div class="reveal text-center" style="transition-delay: 300ms;">
+          <i class="fa-solid fa-leaf text-4xl text-[var(--secondary)] mb-6"></i>
+          <h3 class="text-xl text-white font-bold mb-4">SÜRDÜRÜLEBİLİRLİK</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Çevreye duyarlı malzemeler ve uzun ömürlü yapı teknikleri kullanıyoruz.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-black py-20 border-t border-white/5">
+    <div class="container mx-auto px-6 text-center text-[9px] tracking-[0.4em] text-gray-600 uppercase">
+      © 2025 İBA GROUP CONSTRUCTION | MODERN MİMARİ & GÜVENLİ GELECEK
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const header = document.getElementById('siteHeader');
+      if (window.scrollY > 50) header.classList.add('header-active');
+      else header.classList.remove('header-active');
+    });
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('active'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>

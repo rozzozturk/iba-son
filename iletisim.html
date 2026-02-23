@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>İletişim | İBA Group</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200;400;600&family=Inter:wght@200;300;400;600&display=swap');
+
+    :root {
+      --primary: #0d1117; 
+      --secondary: #b8924a; 
+      --accent: #161b22;
+    }
+
+    body { font-family: 'Inter', sans-serif; color: #d1d5db; background-color: var(--primary); margin: 0; }
+    h1, h2, h3 { font-family: 'Oswald', sans-serif; text-transform: uppercase; letter-spacing: 0.15em; }
+
+    .header-active {
+      background: rgba(13, 17, 23, 0.98) !important;
+      padding: 0.7rem 0 !important;
+      border-bottom: 1px solid rgba(184, 146, 74, 0.2);
+    }
+
+    .contact-input {
+      background: var(--accent);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      color: white;
+      padding: 1rem;
+      width: 100%;
+      outline: none;
+      transition: all 0.3s;
+    }
+    .contact-input:focus { border-color: var(--secondary); }
+
+    .btn-submit {
+      background: var(--secondary);
+      color: var(--primary);
+      padding: 1rem 3rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: 11px;
+      transition: 0.4s;
+    }
+    .btn-submit:hover { background: white; }
+
+    .reveal { opacity: 0; transform: translateY(30px); transition: all 1s ease-out; }
+    .reveal.active { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body>
+
+  <header id="siteHeader" class="fixed inset-x-0 top-0 z-50 transition-all duration-500 py-8 bg-[var(--primary)]">
+    <div class="container mx-auto px-6 lg:px-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-5">
+        <img src="iba-group-logo.png" alt="Logo" class="h-16 lg:h-20 brightness-0 invert" />
+        <div class="flex flex-col border-l border-white/10 pl-5">
+          <span class="text-white text-xl lg:text-2xl font-light tracking-widest uppercase leading-none">İBA GROUP</span>
+          <span class="text-[var(--secondary)] text-[8px] tracking-[0.5em] font-medium uppercase mt-1">İletişim Masası</span>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-10 text-white uppercase text-[10px] tracking-widest font-bold">
+        <a href="index.html" class="hover:text-[var(--secondary)] transition-all">Anasayfa</a>
+        <a href="hakkimizda.html" class="hover:text-[var(--secondary)] transition-all">Kurumsal</a>
+        <a href="projeler.html" class="hover:text-[var(--secondary)] transition-all">Projeler</a>
+        <a href="iletisim.html" class="text-[var(--secondary)] border border-[var(--secondary)] px-6 py-2.5">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="pt-48 pb-32">
+    <section class="container mx-auto px-6 lg:px-16">
+      <div class="reveal active mb-20 text-center">
+        <span class="text-[var(--secondary)] font-bold tracking-[0.6em] text-[10px] mb-4 block uppercase">Bize Ulaşın</span>
+        <h1 class="text-5xl md:text-7xl text-white font-bold">İLETİŞİM</h1>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-20">
+        <div class="reveal">
+          <h2 class="text-2xl text-white font-bold mb-10">BİZE MESAJ GÖNDERİN</h2>
+          <form class="space-y-6">
+            <div class="grid md:grid-cols-2 gap-6">
+              <input type="text" placeholder="ADINIZ" class="contact-input" />
+              <input type="email" placeholder="E-POSTA" class="contact-input" />
+            </div>
+            <input type="text" placeholder="KONU" class="contact-input" />
+            <textarea placeholder="MESAJINIZ" rows="6" class="contact-input"></textarea>
+            <button type="submit" class="btn-submit">GÖNDER</button>
+          </form>
+        </div>
+
+        <div class="reveal" style="transition-delay: 200ms;">
+          <h2 class="text-2xl text-white font-bold mb-10">İLETİŞİM BİLGİLERİ</h2>
+          <div class="space-y-10">
+            <div class="flex items-start gap-6">
+              <i class="fa-solid fa-location-dot text-[var(--secondary)] text-2xl"></i>
+              <div>
+                <h4 class="text-white font-bold mb-2">MERKEZ OFİS</h4>
+                <p class="text-gray-400 font-light">İstanbul, Türkiye</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-6">
+              <i class="fa-solid fa-phone text-[var(--secondary)] text-2xl"></i>
+              <div>
+                <h4 class="text-white font-bold mb-2">TELEFON</h4>
+                <p class="text-gray-400 font-light">0532 164 58 34</p>
+                <p class="text-gray-400 font-light">0544 388 60 09</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-6">
+              <i class="fa-solid fa-envelope text-[var(--secondary)] text-2xl"></i>
+              <div>
+                <h4 class="text-white font-bold mb-2">E-POSTA</h4>
+                <p class="text-gray-400 font-light">info@ibagroupinsaat.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-black py-20 border-t border-white/5">
+    <div class="container mx-auto px-6 text-center text-[9px] tracking-[0.4em] text-gray-600 uppercase">
+      © 2025 İBA GROUP CONSTRUCTION | TÜM HAKLARI SAKLIDIR.
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('active'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>

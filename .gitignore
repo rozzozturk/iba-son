@@ -1,0 +1,16 @@
+# Dependencies / build
+node_modules/
+_next/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Misc
+Untitled

@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>İBA Group | Gayrimenkul Geliştirme & Kentsel Dönüşüm</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Inter:wght@300;400;500;600;700&display=swap');
+
+    :root {
+      --primary: #0b0f15;
+      --secondary: #b8924a;
+      --accent: #131a23;
+      --surface: #18212c;
+      --text-muted: #9ca3af;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #d1d5db;
+      background-color: var(--primary);
+      margin: 0;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Oswald', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+    }
+
+    .header-scrolled {
+      background: rgba(11, 15, 21, 0.96) !important;
+      padding: 0.75rem 0 !important;
+      border-bottom: 1px solid rgba(184, 146, 74, 0.2);
+      backdrop-filter: blur(10px);
+    }
+
+    .hero-overlay {
+      background: linear-gradient(95deg, rgba(11, 15, 21, 0.96) 20%, rgba(11, 15, 21, 0.4) 100%);
+    }
+
+    .zoom-bg {
+      animation: zoomOut 34s infinite alternate ease-in-out;
+      transform-origin: center;
+    }
+
+    @keyframes zoomOut {
+      from { transform: scale(1.08); }
+      to { transform: scale(1); }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: all 0.9s cubic-bezier(0.2, 0.6, 0.2, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .btn-gold {
+      border: 1px solid var(--secondary);
+      color: var(--secondary);
+      padding: 14px 36px;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      font-weight: 700;
+      transition: all 0.35s;
+      position: relative;
+      overflow: hidden;
+      display: inline-block;
+    }
+
+    .btn-gold:hover {
+      background: var(--secondary);
+      color: #fff;
+    }
+
+    .service-card {
+      background: var(--accent);
+      border: 1px solid rgba(255, 255, 255, 0.04);
+      border-bottom: 2px solid transparent;
+      transition: all 0.4s;
+    }
+
+    .service-card:hover {
+      border-bottom-color: var(--secondary);
+      transform: translateY(-8px);
+      background: var(--surface);
+    }
+
+    .badge-gold {
+      background: var(--secondary);
+      color: var(--primary);
+      padding: 5px 12px;
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .zoom-bg,
+      .reveal,
+      .service-card,
+      .btn-gold {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header id="siteHeader" class="fixed inset-x-0 top-0 z-50 transition-all duration-500 py-10">
+    <div class="container mx-auto px-6 lg:px-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-5">
+        <img src="iba-group-logo.png" alt="Logo" class="h-20 lg:h-24 brightness-0 invert" />
+        <div class="flex flex-col border-l border-white/10 pl-5">
+          <span class="text-white text-xl lg:text-2xl font-light tracking-[0.22em] uppercase leading-none">İBA GROUP</span>
+          <span class="text-[var(--secondary)] text-[8px] tracking-[0.34em] font-medium uppercase mt-1">Gayrimenkul Geliştirme Vizyonu</span>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-10 text-white uppercase text-[10px] tracking-[0.22em] font-bold">
+        <a href="index.html" class="text-[var(--secondary)]">Anasayfa</a>
+        <a href="hakkimizda.html" class="hover:text-[var(--secondary)] transition-all">Kurumsal</a>
+        <a href="projeler.html" class="hover:text-[var(--secondary)] transition-all">Projeler</a>
+        <a href="iletisim.html" class="border border-[var(--secondary)] px-7 py-3 hover:bg-[var(--secondary)] hover:text-white transition-all">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="relative h-screen flex items-center bg-black overflow-hidden">
+      <div class="absolute inset-0">
+        <img src="anafoto.jpg" alt="Mimari" class="zoom-bg w-full h-full object-cover opacity-50" />
+        <div class="absolute inset-0 hero-overlay"></div>
+      </div>
+
+      <div class="container mx-auto px-6 lg:px-16 relative z-10">
+        <div class="max-w-4xl reveal active">
+          <span class="text-[var(--secondary)] font-semibold tracking-[0.36em] text-[11px] mb-6 block uppercase">Nitelikli Konut & Kentsel Dönüşüm</span>
+          <h1 class="text-5xl md:text-7xl lg:text-[6.5rem] text-white font-semibold leading-[0.92] mb-10">
+            STRATEJİK <br /> <span class="font-light">GELİŞİM</span>
+          </h1>
+          <p class="text-gray-300 text-lg md:text-xl font-light max-w-2xl mb-12 leading-relaxed">
+            İBA Group; yatırım değeri yüksek, uzun ömürlü ve çağdaş yaşam alanları geliştirir.
+            Her projeyi estetik, mühendislik ve finansal sürdürülebilirlik ekseninde ele alır.
+          </p>
+          <div class="flex flex-wrap gap-6">
+            <a href="projeler.html" class="btn-gold uppercase">Projeleri İncele</a>
+            <a href="iletisim.html" class="px-10 py-4 text-[11px] tracking-[0.18em] font-semibold text-white hover:text-[var(--secondary)] transition-all uppercase flex items-center gap-4">
+              <span class="w-10 h-px bg-[var(--secondary)]"></span> Projenizi Değerlendirelim
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-[var(--accent)] border-y border-white/5">
+      <div class="container mx-auto px-6 lg:px-16 grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+        <div class="reveal">
+          <h2 class="text-4xl text-white font-semibold mb-2">12.000+</h2>
+          <p class="text-[var(--secondary)] text-[10px] tracking-[0.2em] font-semibold uppercase">M² İnşaat Alanı</p>
+        </div>
+        <div class="reveal" style="transition-delay: 100ms;">
+          <h2 class="text-4xl text-white font-semibold mb-2">50+</h2>
+          <p class="text-[var(--secondary)] text-[10px] tracking-[0.2em] font-semibold uppercase">Nitelikli Konut</p>
+        </div>
+        <div class="reveal" style="transition-delay: 200ms;">
+          <h2 class="text-4xl text-white font-semibold mb-2">11+</h2>
+          <p class="text-[var(--secondary)] text-[10px] tracking-[0.2em] font-semibold uppercase">Ticari Ünite</p>
+        </div>
+        <div class="reveal" style="transition-delay: 300ms;">
+          <h2 class="text-4xl text-white font-semibold mb-2">100%</h2>
+          <p class="text-[var(--secondary)] text-[10px] tracking-[0.2em] font-semibold uppercase">Teslimat Disiplini</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-40 bg-[var(--primary)]">
+      <div class="container mx-auto px-6 lg:px-16">
+        <div class="grid lg:grid-cols-12 gap-16 lg:gap-24 items-center">
+          <div class="lg:col-span-5 order-2 lg:order-1 reveal relative">
+            <img src="about-biz-kimiz.png" alt="İBA Group — nitelikli konut ve kentsel dönüşüm projeleri" class="w-full aspect-[4/3] object-cover" />
+            <div class="absolute -bottom-6 -left-6 w-32 h-32 border-b-2 border-l-2 border-[var(--secondary)] opacity-40 hidden sm:block"></div>
+          </div>
+          <div class="lg:col-span-7 order-1 lg:order-2 reveal">
+            <span class="text-[var(--secondary)] font-medium tracking-[0.2em] text-[10px] mb-6 block">Gayrimenkul Geliştirme</span>
+            <h2 class="text-3xl lg:text-4xl font-semibold text-white mb-8 leading-tight" style="text-transform: none; letter-spacing: 0.02em;">Stratejik geliştirme, disiplinli yönetim.</h2>
+            <div class="space-y-6 text-gray-300 text-base lg:text-lg font-light leading-relaxed">
+              <p>
+                İBA Group, taahhüt değil geliştirme odaklı bir gayrimenkul markasıdır. Arsa seçiminden proje teslimine tüm süreç; fizibilite analizi, mühendislik disiplini ve finansal sürdürülebilirlik kriterleriyle yönetilir.
+              </p>
+              <p>
+                Kararlar pazar verisi ve risk kontrolü ile desteklenir. Kentsel dönüşüm ve konut projelerinde süreç yönetimi, teknik standartlar ve etap bazlı maliyet kontrolü tek omurgada toplanır.
+              </p>
+            </div>
+            <ul class="mt-10 space-y-4 border-t border-white/5 pt-10">
+              <li class="flex items-start gap-4 text-gray-300">
+                <span class="text-[var(--secondary)] mt-1 font-semibold text-xs tracking-wider">01</span>
+                <div>
+                  <span class="text-white font-medium text-sm">Süreç yönetimi</span>
+                  <p class="text-gray-500 text-sm mt-0.5">Arsa–teslimat tüm aşamaların tek elde koordinasyonu.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-4 text-gray-300">
+                <span class="text-[var(--secondary)] mt-1 font-semibold text-xs tracking-wider">02</span>
+                <div>
+                  <span class="text-white font-medium text-sm">Risk kontrolü</span>
+                  <p class="text-gray-500 text-sm mt-0.5">Fizibilite, hukuk ve yapısal güvenlik entegrasyonu.</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-4 text-gray-300">
+                <span class="text-[var(--secondary)] mt-1 font-semibold text-xs tracking-wider">03</span>
+                <div>
+                  <span class="text-white font-medium text-sm">Değer mühendisliği</span>
+                  <p class="text-gray-500 text-sm mt-0.5">Maliyet–kalite dengesi ile uzun vadeli değer üretimi.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-40 bg-[var(--accent)]">
+      <div class="container mx-auto px-6 lg:px-16">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-24 reveal">
+          <div>
+            <span class="text-[var(--secondary)] font-semibold tracking-[0.34em] text-[10px] mb-4 block uppercase">Proje Seçkisi</span>
+            <h2 class="text-4xl md:text-5xl font-semibold text-white uppercase">Öne Çıkan <span class="font-light">Projeler</span></h2>
+          </div>
+          <a href="projeler.html" class="text-[10px] font-semibold tracking-[0.18em] uppercase border-b border-[var(--secondary)] pb-2 text-white hover:text-[var(--secondary)] transition-all mt-8 md:mt-0">Tüm Portfolyo</a>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-16">
+          <div class="reveal group">
+            <div class="relative overflow-hidden mb-8 aspect-[16/10]">
+              <div class="absolute top-6 left-6 z-10"><span class="badge-gold uppercase">Suadiye</span></div>
+              <img src="luxury-residential-complex.png" alt="Suadiye proje görseli" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" />
+            </div>
+            <h3 class="text-2xl text-white font-semibold mb-4 tracking-[0.08em]">PRESTİJLİ YAŞAM PROJESİ</h3>
+            <p class="text-gray-400 text-sm font-light leading-relaxed mb-6">7.500 m² brüt inşaat alanında geliştirilen proje; güçlü lokasyon verisi, dengeli birim karması ve sürdürülebilir işletme maliyetleriyle uzun vadeli yatırım değeri üretmek üzere kurgulandı.</p>
+            <div class="flex flex-wrap gap-8 text-[10px] font-semibold text-[var(--secondary)] tracking-[0.16em] uppercase">
+              <span>Alan: 7.500 m²</span>
+              <span>Statü: Devam Eden</span>
+            </div>
+          </div>
+
+          <div class="reveal group" style="transition-delay: 200ms;">
+            <div class="relative overflow-hidden mb-8 aspect-[16/10]">
+              <div class="absolute top-6 left-6 z-10"><span class="badge-gold uppercase">Merter</span></div>
+              <img src="803-parsel-gorsel.png" alt="Merter proje görseli" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" />
+            </div>
+            <h3 class="text-2xl text-white font-semibold mb-4 tracking-[0.08em]">İTTİFAK APARTMANI</h3>
+            <p class="text-gray-400 text-sm font-light leading-relaxed mb-6">Merter aksında konut ve ticari fonksiyonları tek finansal modelde birleştiren proje; nakit akışı sürekliliği, güçlü çıkış değeri ve kontrollü maliyet yapısı odağıyla planlanmıştır.</p>
+            <div class="flex flex-wrap gap-8 text-[10px] font-semibold text-[var(--secondary)] tracking-[0.16em] uppercase">
+              <span>Alan: 4.300 m²</span>
+              <span>Statü: Planlama Aşamasında</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-40">
+      <div class="container mx-auto px-6 lg:px-16">
+        <div class="text-center mb-24 reveal">
+          <h2 class="text-4xl font-semibold text-white uppercase tracking-[0.14em]">Hizmet Alanlarımız</h2>
+          <div class="w-16 h-1 bg-[var(--secondary)] mx-auto mt-6"></div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="service-card p-14 reveal text-center">
+            <i class="fa-solid fa-city text-3xl text-[var(--secondary)] mb-8"></i>
+            <h3 class="text-xl text-white font-semibold mb-6 tracking-[0.1em]">KENTSEL DÖNÜŞÜM YÖNETİMİ</h3>
+            <p class="text-gray-400 text-sm leading-loose">Riskli yapı analizinden hak sahipliği mutabakatına, ruhsat ve uygulama koordinasyonuna kadar tüm dönüşüm süreçlerini teknik ve hukuki entegrasyonla yönetiriz.</p>
+          </div>
+          <div class="service-card p-14 reveal text-center" style="transition-delay: 150ms;">
+            <i class="fa-solid fa-hotel text-3xl text-[var(--secondary)] mb-8"></i>
+            <h3 class="text-xl text-white font-semibold mb-6 tracking-[0.1em]">KONUT & KARMA PROJE GELİŞTİRME</h3>
+            <p class="text-gray-400 text-sm leading-loose">Konsept kurgudan mimari-program eşleşmesine, maliyet kontrolünden yüklenici yönetimine kadar proje üretim sürecini performans odaklı şekilde yapılandırırız.</p>
+          </div>
+          <div class="service-card p-14 reveal text-center" style="transition-delay: 300ms;">
+            <i class="fa-solid fa-gem text-3xl text-[var(--secondary)] mb-8"></i>
+            <h3 class="text-xl text-white font-semibold mb-6 tracking-[0.1em]">FİZİBİLİTE VE DEĞER MODELLEME</h3>
+            <p class="text-gray-400 text-sm leading-loose">Talep analizi, gelir-gider senaryoları ve etaplı yatırım planlarıyla projelerin finansal sürdürülebilirliğini ölçer, maksimum değer üretimi için yol haritası oluştururuz.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-40 bg-[var(--secondary)] text-[var(--primary)] text-center relative overflow-hidden">
+      <div class="container mx-auto px-6 reveal">
+        <h2 class="text-5xl md:text-7xl font-semibold mb-10 uppercase leading-none tracking-[0.08em]">Projenizi Birlikte <br /> Geliştirelim.</h2>
+        <a href="iletisim.html" class="inline-block bg-[var(--primary)] text-white px-16 py-6 font-semibold tracking-[0.18em] text-xs uppercase hover:bg-white hover:text-black transition-all">Yatırım Görüşmesi Talep Edin</a>
+      </div>
+      <div class="absolute inset-0 opacity-5 flex items-center justify-center pointer-events-none">
+        <span class="text-[20rem] font-black uppercase tracking-[0.1em]">IBA</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-black py-24 border-t border-white/5">
+    <div class="container mx-auto px-6 lg:px-16">
+      <div class="grid md:grid-cols-3 gap-20 mb-20">
+        <div>
+          <img src="iba-group-logo.png" alt="İBA Group logo" class="h-24 mb-10 brightness-0 invert" />
+          <p class="text-gray-500 text-xs leading-loose uppercase tracking-[0.08em]">
+            İBA Group, mühendislik doğruluğu ve finansal planlama disiplini ile yüksek değerli gayrimenkul projeleri geliştirir.
+          </p>
+        </div>
+        <div class="text-[10px] tracking-[0.18em] font-semibold text-gray-400 uppercase">
+          <h5 class="text-white mb-8">Hızlı Menü</h5>
+          <ul class="space-y-4">
+            <li><a href="index.html" class="hover:text-[var(--secondary)]">Anasayfa</a></li>
+            <li><a href="hakkimizda.html" class="hover:text-[var(--secondary)]">Kurumsal</a></li>
+            <li><a href="projeler.html" class="hover:text-[var(--secondary)]">Projeler</a></li>
+            <li><a href="iletisim.html" class="hover:text-[var(--secondary)]">İletişim</a></li>
+          </ul>
+        </div>
+        <div class="text-[10px] tracking-[0.18em] font-semibold text-gray-400 uppercase">
+          <h5 class="text-white mb-8">İletişim</h5>
+          <p class="mb-4">İstanbul, Türkiye</p>
+          <p class="mb-4">0532 164 58 34</p>
+          <p class="text-[var(--secondary)] tracking-normal lowercase">info@ibagroupinsaat.com</p>
+        </div>
+      </div>
+      <div class="pt-10 border-t border-white/5 text-center text-[9px] tracking-[0.34em] text-gray-700 uppercase">
+        © 2025 İBA Group | Gayrimenkul Geliştirme ve Kentsel Dönüşüm.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const header = document.getElementById('siteHeader');
+      if (window.scrollY > 50) header.classList.add('header-scrolled');
+      else header.classList.remove('header-scrolled');
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) entry.target.classList.add('active');
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
